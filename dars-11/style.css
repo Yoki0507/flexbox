@@ -1,0 +1,35 @@
+*{
+    text-align: center;
+}
+.ded{
+  justify-content: space-evenly;
+  text-align: center;
+}
+
+.lel{
+    text-align: center;
+}
+
+.bak{
+    background-color: red;
+    margin: 30px;
+    border: cap;
+    padding: 50px;
+    text-align: center;
+}
+
+.baka{
+    text-align: center;
+    background-color: red;
+    margin: 30px;
+    border: px;;
+    padding: 50px;
+}
+
+.dead{
+    text-align: center;
+    display: flex;
+    margin: auto;
+}
+
+
